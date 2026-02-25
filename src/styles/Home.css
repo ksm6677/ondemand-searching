@@ -1,0 +1,143 @@
+.home-container {
+    max-width: 100%;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.main-stat-card {
+    background: white;
+    padding: 24px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 140px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.stat-icon-wrapper {
+    color: #718ebf;
+    opacity: 0.7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-stat-card .label {
+    font-size: 0.9rem;
+    color: #718ebf;
+    font-weight: 500;
+}
+
+.main-stat-card .value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #343c6a;
+    line-height: 1;
+}
+
+.stat-trend {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.stat-trend.positive {
+    color: #00ba9a;
+}
+
+.stat-trend.negative {
+    color: #ff4b4a;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    padding: 24px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid #f0f3f8;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--secondary-color);
+}
+
+.cat-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.cat-icon-box {
+    width: 44px;
+    height: 44px;
+    background-color: #f0f4ff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4a72ff;
+}
+
+.cat-count-pill {
+    background-color: #f1f4f9;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #718ebf;
+}
+
+.cat-info {
+    text-align: left;
+}
+
+.cat-info h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #343c6a;
+    margin-bottom: 6px;
+}
+
+.cat-info p {
+    font-size: 0.85rem;
+    color: #718ebf;
+    line-height: 1.4;
+}
