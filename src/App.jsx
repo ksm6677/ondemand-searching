@@ -5,6 +5,7 @@ import ExpertList from './pages/ExpertList';
 import ExpertDetail from './pages/ExpertDetail';
 import './styles/variables.css';
 import './styles/Layout.css';
+import logo from './assets/logo.png';
 
 const Layout = ({ children }) => {
     const location = useLocation();
@@ -23,7 +24,7 @@ const Layout = ({ children }) => {
                 <div className="logo-section" style={{ padding: '0 24px', marginBottom: '30px' }}>
                     <Link to="/" style={{ display: 'block', textDecoration: 'none' }}>
                         <img
-                            src="/src/assets/logo.png"
+                            src={logo}
                             alt="Direct Sourcing"
                             style={{ width: '100%', height: 'auto', display: 'block' }}
                         />
